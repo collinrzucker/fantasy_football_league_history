@@ -9250,5 +9250,50 @@
     "homeScore": 180.88,
     "away": "john",
     "awayScore": 104.4
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "type": "regular",
+    "home": "conor",
+    "homeScore": 161.32,
+    "away": "collin",
+    "awayScore": 98.06
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "type": "regular",
+    "home": "sam",
+    "homeScore": 115.92,
+    "away": "chris",
+    "awayScore": 92.5
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "type": "regular",
+    "home": "greg",
+    "homeScore": 135.2,
+    "away": "owen",
+    "awayScore": 106.74
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "type": "regular",
+    "home": "john",
+    "homeScore": 122.12,
+    "away": "andy",
+    "awayScore": 109.36
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "type": "regular",
+    "home": "matt",
+    "homeScore": 115.56,
+    "away": "steve",
+    "awayScore": 101.26
   }
 ]
