@@ -1193,7 +1193,7 @@
         "rank": 1,
         "managerId": "andy",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "playoffs": null,
         "championship": null
       },
@@ -1201,14 +1201,14 @@
         "rank": 2,
         "managerId": "chris",
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "playoffs": null,
         "championship": null
       },
       {
         "rank": 3,
         "managerId": "conor",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "playoffs": null,
         "championship": null
@@ -1217,14 +1217,14 @@
         "rank": 4,
         "managerId": "collin",
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "playoffs": null,
         "championship": null
       },
       {
         "rank": 5,
         "managerId": "greg",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "playoffs": null,
         "championship": null
@@ -1232,7 +1232,7 @@
       {
         "rank": 6,
         "managerId": "john",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "playoffs": null,
         "championship": null
@@ -1240,7 +1240,7 @@
       {
         "rank": 7,
         "managerId": "matt",
-        "wins": 3,
+        "wins": 4,
         "losses": 9,
         "playoffs": null,
         "championship": null
@@ -1249,14 +1249,14 @@
         "rank": 8,
         "managerId": "owen",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "playoffs": null,
         "championship": null
       },
       {
         "rank": 9,
         "managerId": "sam",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "playoffs": null,
         "championship": null
@@ -1265,7 +1265,7 @@
         "rank": 10,
         "managerId": "steve",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "playoffs": null,
         "championship": null
       }
