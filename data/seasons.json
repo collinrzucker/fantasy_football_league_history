@@ -1192,81 +1192,81 @@
       {
         "rank": 1,
         "managerId": "andy",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
-        "playoffs": null,
+        "playoffs": true,
         "championship": null
       },
       {
         "rank": 2,
         "managerId": "chris",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
-        "playoffs": null,
+        "playoffs": true,
         "championship": null
       },
       {
         "rank": 3,
         "managerId": "conor",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
-        "playoffs": null,
+        "playoffs": true,
         "championship": null
       },
       {
         "rank": 4,
         "managerId": "collin",
-        "wins": 4,
+        "wins": 5,
         "losses": 9,
-        "playoffs": null,
+        "playoffs": false,
         "championship": null
       },
       {
         "rank": 5,
         "managerId": "greg",
         "wins": 8,
-        "losses": 5,
-        "playoffs": null,
+        "losses": 6,
+        "playoffs": true,
         "championship": null
       },
       {
         "rank": 6,
         "managerId": "john",
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
-        "playoffs": null,
+        "playoffs": true,
         "championship": null
       },
       {
         "rank": 7,
         "managerId": "matt",
         "wins": 4,
-        "losses": 9,
-        "playoffs": null,
+        "losses": 10,
+        "playoffs": false,
         "championship": null
       },
       {
         "rank": 8,
         "managerId": "owen",
         "wins": 5,
-        "losses": 8,
-        "playoffs": null,
+        "losses": 9,
+        "playoffs": false,
         "championship": null
       },
       {
         "rank": 9,
         "managerId": "sam",
         "wins": 8,
-        "losses": 5,
-        "playoffs": null,
+        "losses": 6,
+        "playoffs": true,
         "championship": null
       },
       {
         "rank": 10,
         "managerId": "steve",
         "wins": 5,
-        "losses": 8,
-        "playoffs": null,
+        "losses": 9,
+        "playoffs": false,
         "championship": null
       }
     ]
