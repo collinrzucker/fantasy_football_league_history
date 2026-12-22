@@ -30,7 +30,8 @@ export default async function SeasonsPage({ searchParams }: SeasonsPageProps) {
           Season-by-season standings
         </h2>
         <p className="text-sm text-text-muted">
-          Final regular-season standings, 2012–2026
+          2012–2026. Completed seasons are ordered by playoff finish, and the
+          season in progress by win percentage. Records are regular season only.
         </p>
       </div>
 

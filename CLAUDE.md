@@ -11,39 +11,42 @@ gaps, and two tracked "planned" items in detail. This file is the
 higher-level orientation; `data/README.md` is the source of truth for
 data specifics.
 
-## Git workflow (already set up, just follow it)
+## Git workflow
 
-- I (Claude) commit to `claude/fantasy-football-dashboard-7aj4cx` — that's
-  fixed by this environment's config, not a choice.
+- Work on a feature branch, never directly on `main`. Use the branch the
+  current session or Collin names (branch names differ between sessions).
+  Sync it with `main` before starting.
 - `main` is what Vercel deploys (auto-detected via GitHub integration,
   configured in Vercel's Environments settings — the Settings → Git page
   does NOT have a "Production Branch" field in the current Vercel UI,
   despite that being the classic location).
-- We merge the feature branch into `main` at checkpoints, when the user
-  asks ("let's merge to main" / "I want to see the dashboard update") —
-  not automatically after every commit. Always confirm before merging
-  unless already asked.
+- Merging to `main` updates the live site, so ask Collin before every merge
+  or push to `main`, unless they have already asked for that one.
 - Commit after each logical chunk of work (one matchup-data import, one
   feature, one data fix), not batched at the end of a session. Typecheck
   (`npx tsc --noEmit`), lint (`npm run lint`), and build (`npm run build`)
   before every commit.
-- This environment's container gets reclaimed between sessions —
-  `node_modules` will be gone at the start of a new session. Run
-  `npm install` first thing. Also re-check `npm audit` occasionally;
-  we already had to bump Next.js once mid-project for a critical CVE.
+- The cloud container gets reclaimed between sessions, so run `npm install`
+  first. Also re-check `npm audit` occasionally; Next.js has needed a
+  security bump mid-project before.
 
-## Current data status (as of 2026-09-20)
+## Current data status (as of 2026-12-22)
 
-`data/matchups.json` — **fully backfilled, 2012–2026** (regular season +
-playoffs for every completed season, validated manager-by-manager against
-`data/seasons.json`; 2026 has Week 1 only so far, add weekly as results
-come in). Powers the Head-to-Head tab and homepage Career Records table.
+- `data/matchups.json`: complete from 2012 through 2026 Week 15 (first
+  round of the 2026 playoffs). Still to add: the Week 16 semifinals and the
+  championship. Powers Head-to-Head, Career Records, Single-Week
+  Performances, Championship History, and the per-season points and Luck
+  Index on Season History.
+- `data/seasons.json`: 2012–2026. 2026 has final regular-season records and
+  playoff flags but stays `complete: false` until the championship is
+  played. `scripts/import-matchups.mjs` does **not** update this file, so
+  edit it by hand. When the season ends, set `complete: true`, `champion`,
+  `runnerUp`, each `championship` flag, and reorder `rank` by playoff finish.
+- `data/draftOrder.json` (2012–2026) and `data/keepers.json` (2021–2026):
+  complete.
 
-`data/draftOrder.json`: complete, 2012–2025.
-
-`data/seasons.json` and `data/keepers.json`: complete for all seasons
-already (2012–2026), these were filled in earlier in the project from
-the original Google Sheet, independent of the matchups backfill effort.
+For weekly updates, Collin sends the scores and the steps below
+(cross-check, then import) still apply.
 
 ## How we backfill a season's matchup data (the established process)
 
@@ -80,30 +83,14 @@ matchups so far — trust it, don't skip the cross-checks to go faster.
 
 ## Known planned work
 
-Running backlog of dashboard UI/data feature requests, tracked ad hoc as
-the user adds them (not in priority order — ask before starting on one if
-unclear which is next):
+- **Yahoo API:** waiting on Yahoo to approve API access. `scripts/yahoo-auth.mjs`
+  and `scripts/yahoo-league-chain.mjs` are the groundwork (tokens go in
+  `.env.local`, which is gitignored). Collin has no other large design or
+  feature work planned until it is approved.
+- Earlier dashboard backlog (2026-09-20 items, Single-Week Performances,
+  Championship History, nav tab order) is all done.
 
-All 9 items from the 2026-09-20 backlog are done:
-Career Records consolidation + Pythagorean win%/Luck Index, Season
-History win%-sort for in-progress seasons, Draft Order footnote removal +
-click-to-highlight + table/chart toggle, Keepers inline-text removal,
-Head-to-Head subtitle + totals column.
-
-~~"All-Time Performances" tab (Best/Stinkers, top 10 single-week scores
-with inline year/week/round/opponent context)~~ — done, added 2026-09-22.
-
-~~New "Championship History" tab — chronological table of championship
-game scores, most recent first (Season, Champion, Champion Score,
-Runner-Up, Runner-Up Score — no extra columns, confirmed with the
-user)~~ — done, added 2026-10-31. Slotted into the nav right after
-Season History.
-
-~~Re-order nav tabs: Career Records, Season History, Championship
-History, Head to Head, Single-Week Performances (renamed from
-"Performances"), Draft Order, Keepers~~ — done, added 2026-10-31.
-
-No items currently pending — ask the user before assuming what's next.
+Ask Collin before assuming what is next.
 
 ## Design system
 
